@@ -1,0 +1,11 @@
+.pio/
+.vscode/
+.idea/
+*.bin
+*.elf
+*.map
+*.log
+.env
+.env.*
+secrets.h
+__pycache__/
